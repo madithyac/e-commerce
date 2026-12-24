@@ -1,0 +1,27 @@
+[
+    {
+        "id":1,
+        "name":"Book",
+        "price": "₹45.89",
+        "imgUrl":"/imgs/book.jpg"
+    },
+    {
+        "id":2,
+        "name":"Computer",
+        "price": "₹1905.53",
+        "imgUrl":"/imgs/computer.jpg"
+    },
+    {
+        "id":3,
+        "name":"Banana",
+        "price": "₹5.04",
+        "imgUrl":"/imgs/banana.jpg"
+    },
+    {
+        "id":4,
+        "name":"Car",
+        "price": "₹13745078.55",
+        "imgUrl":"/imgs/car.jpg"
+    }
+
+]
